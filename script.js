@@ -28,7 +28,7 @@ function playRound() {
   let humanChoice = getHumanChoice(
     "Choose Your Warrior! Rock(R), Paper(P) or Scissors(S)"
   );
-  console.log(cpuChoice, humanChoice);
+  //console.log(cpuChoice, humanChoice);
   let inp = new Set([cpuChoice, humanChoice]);
   let gameBoard = new Map();
   gameBoard[cpuChoice] = "CPU";
@@ -37,32 +37,32 @@ function playRound() {
   if (inp.size == 1) {
     return console.log("It's a Tie");
   } else if (inp.symmetricDifference(new Set(["R", "P"])).size == 0) {
-    console.log(`${gameBoard["P"]} (Paper) beats ${gameBoard["R"]} (Rock)`);
+    alert(`${gameBoard["P"]} (Paper) beats ${gameBoard["R"]} (Rock)`);
 
     switch (gameBoard["P"]) {
       case "CPU":
-        computerScore += 1;
+        cpuScore += 1;
       case "Human":
         humanScore += 1;
     }
   } else if (inp.symmetricDifference(new Set(["P", "S"])).size == 0) {
-    console.log(`${gameBoard["S"]} (Scissors) beats ${gameBoard["P"]} (Paper)`);
+    alert(`${gameBoard["S"]} (Scissors) beats ${gameBoard["P"]} (Paper)`);
     switch (gameBoard["S"]) {
       case "CPU":
-        computerScore += 1;
+        cpuScore += 1;
       case "Human":
         humanScore += 1;
     }
   } else if (inp.symmetricDifference(new Set(["R", "S"])).size == 0) {
-    console.log(`${gameBoard["R"]} (Rock) beats ${gameBoard["S"]} (Scissors)`);
+    alert(`${gameBoard["R"]} (Rock) beats ${gameBoard["S"]} (Scissors)`);
     switch (gameBoard["R"]) {
       case "CPU":
-        computerScore += 1;
+        cpuScore += 1;
       case "Human":
         humanScore += 1;
     }
   }
-  console.log(`You: ${humanScore}, 'CPU':${cpuScore}`);
+  alert(`You: ${humanScore}, 'CPU':${cpuScore}`);
 }
 while (true) {
   playRound();
