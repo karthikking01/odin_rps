@@ -1,0 +1,75 @@
+#login {
+    display: flex;
+    flex-direction: column;
+}
+
+#name {
+    text-align: center;
+}
+
+#game {
+    align-items: center;
+    flex-direction: column;
+    display: none;
+    justify-content: space-around;
+    height: fit-content;
+}
+
+#game div {
+    display: flex;
+    max-width: fit-content;
+    width: 33%;
+    height: 50px;
+    justify-content: space-between;
+}
+
+#game div div {
+    background-color: aqua;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+#gamespace{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-top: 128px;
+    width: fit-content;
+}
+
+#gamespace div {
+    width: fit-content;
+    height: fit-content;
+}
+
+.starter {
+    width: fit-content;
+    align-self: center;
+}
+#game div button {
+    text-align: center;
+    width: 150px;
+}
+
+#pts, #pts *{  
+    background-color: aqua;
+    text-align: center;
+    border: 2px whitesmoke solid;
+}
+
+#pts{
+    display: none;
+}
+
+#choice td{
+    font-size: xx-large;
+    height: 100px;
+    width: 100px;
+    text-align: center;
+}
+
+#choice{
+    display: none;
+    padding-bottom: 50px;
+}

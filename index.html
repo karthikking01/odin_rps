@@ -1,12 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <script src="script.js"></script>
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" type="module"></script>
 </head>
-<body >
-    
+
+<body>
+    <h1>Rock Paper Scissors</h1>
+    <div id="login">
+        <input type="text" id="name" placeholder="Enter your name" class="starter">
+        <button id="start", class="starter">Start</button>
+    </div>
+    <div id="game">
+        <div>
+            <button id="r">Rock</button>
+            <button id="p">Paper</button>
+            <button id="s">Scissors</button>
+        </div>
+    <h1 style="text-align: center;"id='msg'>Make Your Choice!</h1>
+        <div id="gamespace">
+            <h2 id="pr" style="display: none; text-align: center;">Previous Round</h2>
+            <table id="choice">
+                <td id="humanChoice">X</td>
+                <td>VS</td>
+                <td id="cpuChoice">X</td>
+            </table>
+            <table id="pts">
+                <tr>
+                <th id="uname">Player</th>
+                <th>Computer</th>
+                </tr>
+                <tr>
+                <td id="humanScore">0</td>
+                <td id="cpuScore">0</td>
+                </tr>
+            </table>
+        </div>
+        </div>
+    </div>
 </body>
+
 </html>
